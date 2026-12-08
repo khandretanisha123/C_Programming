@@ -1,15 +1,14 @@
 /*
-    Input :
-        rows = 4 
-        cols = 4
+    input :
+        row = 4
+        col = 4
 
-    Output :
+    output :
 
-        *   *   *   *
-        *   *   *   #
-        *   *   #   #
+        *   *   *   *   
+        *   *   *   #   
+        *   *   #   #   
         *   #   #   #
-
 */
 
 #include<stdio.h>
@@ -28,41 +27,43 @@
 
 void Pattern( int iRows , int iCols)
 {
-    int i ,j ,iCount = 0 ;
-
-    iCount = 2 + iCols ;
-
-    for(i = 1 ; i <= iRows ; i ++)
+    int i ,j = 0 ;
+    
+    if(iRows == iCols )
     {
-        for( j = 1 ; j <= iCols ; j++)
+        for(i = 1 ; i <= iRows ; i++)
         {
-            if((i+j) >= iCount)
+            for( j = 1 ; j <= iCols ; j++)
             {
-                printf("#\t");
+                if(j < iCols - i - 1)
+                {
+                    printf("#\t");
+                }
+                else
+                {
+                    printf("*\t");
+                }
             }
-            else
-            {
-                printf("*\t");
-            }
+            printf("\n\n");
         }
-
-        printf("\n\n");
     }
-
+    else
+    {
+        printf("Invalide Input");
+    }
 }
-
 int main()
 {
     int iValue1 = 0 ;
     int iValue2 = 0 ;
 
-    printf("Enter number of rows :");
+    printf("Enter Rows : ");
     scanf("%d",&iValue1);
 
-    printf("Enter number of columns :");
-    scanf("%d",&iValue2);
+    printf("Enter Columns :");
+    scanf("%d",& iValue2);
 
-    Pattern(iValue1,iValue2);
+    Pattern(iValue1 , iValue2);
 
     return EXIT_SUCCESS;
 }
