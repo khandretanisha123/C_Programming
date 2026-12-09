@@ -15,7 +15,7 @@
 //      
 //     Funtion name :    Frequency
 //     Description  :    Frequency of specific number
-//     Input        :    Array and its length
+//     Input        :    Array and its length and Number
 //     Output       :    int iCount
 //     Author       :    Tanisha Pramod Khandre
 //     Date         :    07/12/2026
